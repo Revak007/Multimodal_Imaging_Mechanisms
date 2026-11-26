@@ -1,0 +1,6 @@
+Invalid MIT-MAGIC-COOKIE-1 key
+WARNING: saving figure to file figures/umaptrain-samples_umap.pdf
+/home/kulkarnr/.local/lib/python3.9/site-packages/scanpy/plotting/_utils.py:363: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+{'1': 'magenta', '2': 'green', '3': 'blue', '4': 'white', '5': 'orange', '6': 'purple', '7': 'pink', '8': 'brown', '9': 'gray', '10': 'black', '11': 'yellow', '12': 'red', '13': 'cyan', '14': 'turquoise', '15': 'lavender', '16': 'olive', '17': 'maroon', '1-low_attn': 'navy', '6-low_attn': 'teal', '9-low_attn': 'gold', '4-low_attn': 'coral', '2-low_attn': 'lime', '16-low_attn': 'indigo', '8-low_attn': 'beige', '10-low_attn': 'crimson', '3-low_attn': 'khaki', '14-low_attn': 'orchid', '20-low_attn': 'plum', '5-low_attn': 'salmon', '7-low_attn': 'chocolate', '23-low_attn': 'tomato', '12-low_attn': 'azure', '19-low_attn': 'mintcream', '21-low_attn': 'slateblue', '15-low_attn': 'seagreen', '17-low_attn': 'sienna', '11-low_attn': 'skyblue', '13-low_attn': 'peru', '22-low_attn': 'wheat', '18-low_attn': 'steelblue'}
+gl3204.arc-ts.umich.edu

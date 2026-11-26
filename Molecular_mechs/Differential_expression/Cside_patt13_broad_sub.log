@@ -1,0 +1,264 @@
+Loading required package: SeuratObject
+Loading required package: sp
+
+Attaching package: ‘SeuratObject’
+
+The following objects are masked from ‘package:base’:
+
+    intersect, t
+
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+
+Attaching package: ‘anndata’
+
+The following object is masked from ‘package:SeuratObject’:
+
+    Layers
+
+Loading required package: spatstat.data
+Loading required package: spatstat.geom
+spatstat.geom 3.2-9
+
+Attaching package: ‘spatstat.geom’
+
+The following object is masked from ‘package:grid’:
+
+    as.mask
+
+The following object is masked from ‘package:patchwork’:
+
+    area
+
+Loading required package: spatstat.random
+spatstat.random 3.2-3
+Loading required package: spatstat.explore
+Loading required package: nlme
+
+Attaching package: ‘nlme’
+
+The following object is masked from ‘package:dplyr’:
+
+    collapse
+
+spatstat.explore 3.2-7
+Loading required package: spatstat.model
+Loading required package: rpart
+spatstat.model 3.2-11
+Loading required package: spatstat.linnet
+spatstat.linnet 3.1-5
+
+spatstat 3.0-8 
+For an introduction to spatstat, type ‘beginner’ 
+
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:spatstat.geom’:
+
+    shift
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, first, last
+
+
+Attaching package: ‘purrr’
+
+The following object is masked from ‘package:data.table’:
+
+    transpose
+
+The following object is masked from ‘package:hdf5r’:
+
+    flatten_df
+
+Loading required package: foreach
+
+Attaching package: ‘foreach’
+
+The following objects are masked from ‘package:purrr’:
+
+    accumulate, when
+
+Loading required package: iterators
+Loading required package: parallel
+[1] "Loading in the counts matrices"
+[1] "Done loading all samples st"
+Warning message:
+In asMethod(object) :
+  sparse->dense coercion: allocating vector of size 1.1 GiB
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 14002
+process_cell_type_info: number of genes in reference: 11007
+
+          B.cells              CAFs Cancer.Epithelial       Endothelial 
+              586               526              1254               481 
+          Myeloid Normal.Epithelial      Plasmablasts               PVL 
+             1201               698               226               264 
+          T.cells 
+             8766 
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: B.cells found DE genes: 234
+get_de_genes: CAFs found DE genes: 210
+get_de_genes: Cancer.Epithelial found DE genes: 433
+get_de_genes: Endothelial found DE genes: 254
+get_de_genes: Myeloid found DE genes: 199
+get_de_genes: Normal.Epithelial found DE genes: 167
+get_de_genes: Plasmablasts found DE genes: 145
+get_de_genes: PVL found DE genes: 236
+get_de_genes: T.cells found DE genes: 257
+get_de_genes: total DE genes: 1699
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: B.cells found DE genes: 584
+get_de_genes: CAFs found DE genes: 376
+get_de_genes: Cancer.Epithelial found DE genes: 847
+get_de_genes: Endothelial found DE genes: 518
+get_de_genes: Myeloid found DE genes: 382
+get_de_genes: Normal.Epithelial found DE genes: 425
+get_de_genes: Plasmablasts found DE genes: 267
+get_de_genes: PVL found DE genes: 454
+get_de_genes: T.cells found DE genes: 515
+get_de_genes: total DE genes: 3108
+set_global_Q_all: begin
+set_global_Q_all: finished
+Done creating aggregate rctd obj
+run.CSIDE.single: filtered out cell types: c(B.cells = 1, Normal.Epithelial = 3, PVL = 9) due to not having sufficiently many pixels with explanatory.value on either side of medv = 0.5. Please note that it is required to have on either side of medv at least (one half of cell_type_threshold) = 2 pixels.
+Warning: run.CSIDE.general: removing the following cell types due to insufficient counts per region. Consider lowering cell_type_threshold or proceeding with removed cell types. Cell types: Normal.Epithelial, B.cells, PVL, 
+run.CSIDE.general: running CSIDE with cell types T.cells, Myeloid, Plasmablasts, Endothelial, Cancer.Epithelial, CAFs
+run.CSIDE.general: configure params_to_test = 2, 
+filter_genes: filtering genes based on threshold = 5e-05
+set_global_Q_all: begin
+set_global_Q_all: finished
+starting worker pid=3752304 on localhost:11917 at 23:03:05.093
+starting worker pid=3752336 on localhost:11917 at 23:03:05.373
+starting worker pid=3752350 on localhost:11917 at 23:03:05.648
+starting worker pid=3752364 on localhost:11917 at 23:03:05.922
+Loading required package: spacexr
+loaded spacexr and set parent environment
+Loading required package: Rcpp
+Loading required package: RcppZiggurat
+Loading required package: RcppParallel
+
+Attaching package: ‘RcppParallel’
+
+The following object is masked from ‘package:Rcpp’:
+
+    LdFlags
+
+
+Rfast: 2.1.0
+ ___ __ __ __ __    __ __ __ __ __ _             _               __ __ __ __ __     __ __ __ __ __ __   
+|  __ __ __ __  |  |  __ __ __ __ _/            / \             |  __ __ __ __ /   /__ __ _   _ __ __\  
+| |           | |  | |                         / _ \            | |                        / /          
+| |           | |  | |                        / / \ \           | |                       / /          
+| |           | |  | |                       / /   \ \          | |                      / /          
+| |__ __ __ __| |  | |__ __ __ __           / /     \ \         | |__ __ __ __ _        / /__/\          
+|    __ __ __ __|  |  __ __ __ __|         / /__ _ __\ \        |_ __ __ __ _   |      / ___  /           
+|   \              | |                    / _ _ _ _ _ _ \                     | |      \/  / /       
+| |\ \             | |                   / /           \ \                    | |         / /          
+| | \ \            | |                  / /             \ \                   | |        / /          
+| |  \ \           | |                 / /               \ \                  | |       / /          
+| |   \ \__ __ _   | |                / /                 \ \     _ __ __ __ _| |      / /          
+|_|    \__ __ __\  |_|               /_/                   \_\   /_ __ __ __ ___|      \/             team
+Loading required package: spacexr
+loaded spacexr and set parent environment
+Loading required package: Rcpp
+Loading required package: RcppZiggurat
+Loading required package: RcppParallel
+
+Attaching package: ‘RcppParallel’
+
+The following object is masked from ‘package:Rcpp’:
+
+    LdFlags
+
+
+Rfast: 2.1.0
+ ___ __ __ __ __    __ __ __ __ __ _             _               __ __ __ __ __     __ __ __ __ __ __   
+|  __ __ __ __  |  |  __ __ __ __ _/            / \             |  __ __ __ __ /   /__ __ _   _ __ __\  
+| |           | |  | |                         / _ \            | |                        / /          
+| |           | |  | |                        / / \ \           | |                       / /          
+| |           | |  | |                       / /   \ \          | |                      / /          
+| |__ __ __ __| |  | |__ __ __ __           / /     \ \         | |__ __ __ __ _        / /__/\          
+|    __ __ __ __|  |  __ __ __ __|         / /__ _ __\ \        |_ __ __ __ _   |      / ___  /           
+|   \              | |                    / _ _ _ _ _ _ \                     | |      \/  / /       
+| |\ \             | |                   / /           \ \                    | |         / /          
+| | \ \            | |                  / /             \ \                   | |        / /          
+| |  \ \           | |                 / /               \ \                  | |       / /          
+| |   \ \__ __ _   | |                / /                 \ \     _ __ __ __ _| |      / /          
+|_|    \__ __ __\  |_|               /_/                   \_\   /_ __ __ __ ___|      \/             team
+Loading required package: spacexr
+loaded spacexr and set parent environment
+Loading required package: Rcpp
+Loading required package: RcppZiggurat
+Loading required package: RcppParallel
+
+Attaching package: ‘RcppParallel’
+
+The following object is masked from ‘package:Rcpp’:
+
+    LdFlags
+
+
+Rfast: 2.1.0
+ ___ __ __ __ __    __ __ __ __ __ _             _               __ __ __ __ __     __ __ __ __ __ __   
+|  __ __ __ __  |  |  __ __ __ __ _/            / \             |  __ __ __ __ /   /__ __ _   _ __ __\  
+| |           | |  | |                         / _ \            | |                        / /          
+| |           | |  | |                        / / \ \           | |                       / /          
+| |           | |  | |                       / /   \ \          | |                      / /          
+| |__ __ __ __| |  | |__ __ __ __           / /     \ \         | |__ __ __ __ _        / /__/\          
+|    __ __ __ __|  |  __ __ __ __|         / /__ _ __\ \        |_ __ __ __ _   |      / ___  /           
+|   \              | |                    / _ _ _ _ _ _ \                     | |      \/  / /       
+| |\ \             | |                   / /           \ \                    | |         / /          
+| | \ \            | |                  / /             \ \                   | |        / /          
+| |  \ \           | |                 / /               \ \                  | |       / /          
+| |   \ \__ __ _   | |                / /                 \ \     _ __ __ __ _| |      / /          
+|_|    \__ __ __\  |_|               /_/                   \_\   /_ __ __ __ ___|      \/             team
+Loading required package: spacexr
+loaded spacexr and set parent environment
+Loading required package: Rcpp
+Loading required package: RcppZiggurat
+Loading required package: RcppParallel
+
+Attaching package: ‘RcppParallel’
+
+The following object is masked from ‘package:Rcpp’:
+
+    LdFlags
+
+
+Rfast: 2.1.0
+ ___ __ __ __ __    __ __ __ __ __ _             _               __ __ __ __ __     __ __ __ __ __ __   
+|  __ __ __ __  |  |  __ __ __ __ _/            / \             |  __ __ __ __ /   /__ __ _   _ __ __\  
+| |           | |  | |                         / _ \            | |                        / /          
+| |           | |  | |                        / / \ \           | |                       / /          
+| |           | |  | |                       / /   \ \          | |                      / /          
+| |__ __ __ __| |  | |__ __ __ __           / /     \ \         | |__ __ __ __ _        / /__/\          
+|    __ __ __ __|  |  __ __ __ __|         / /__ _ __\ \        |_ __ __ __ _   |      / ___  /           
+|   \              | |                    / _ _ _ _ _ _ \                     | |      \/  / /       
+| |\ \             | |                   / /           \ \                    | |         / /          
+| | \ \            | |                  / /             \ \                   | |        / /          
+| |  \ \           | |                 / /               \ \                  | |       / /          
+| |   \ \__ __ _   | |                / /                 \ \     _ __ __ __ _| |      / /          
+|_|    \__ __ __\  |_|               /_/                   \_\   /_ __ __ __ ___|      \/             team
+Warning message:
+In run.CSIDE.general(myRCTD, X1, X2, barcodes, cell_types, cell_type_threshold = cell_type_threshold,  :
+  run.CSIDE.general: some parameters are set to the CSIDE vignette values, which are intended for testing but not proper execution. For more accurate results, consider using the default parameters to this function.
+Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection
+Calls: load -> readChar
+In addition: Warning message:
+In readChar(con, 5L, useBytes = TRUE) :
+  cannot open compressed file '/nfs/turbo/umms-ukarvind/shared_data/bulk_to_spatial_ai/output/molecular_analysis/cside_res_discrete_agg_subset_broad.RData', probable reason 'No such file or directory'
+Execution halted
+gl3081.arc-ts.umich.edu

@@ -1,0 +1,22 @@
+/home/kulkarnr/.conda/envs/sf/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/home/kulkarnr/.conda/envs/sf/lib/python3.9/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/nfs/turbo/umms-ukarvind/kulkarnr/slideflow_test/Modularized_framework/Map_tiles_ST/Make_fake_ffpe_tfr.py:181: DeprecationWarning: The truth value of an empty array is ambiguous. Returning False, but in future this will result in an error. Use `array.size > 0` to check that an array is not empty.
+  if(tile_names != []):
+0
+[13:02:34] INFO     Will write (x,y) for all locations based on png name        
+                    formatting as sampname_tile_x_y                             
+[13:02:37] INFO     Wrote 824 images to                                         
+                    [92m/nfs/turbo/umms-ukarvind/shared_data/bulk_to_spatial_ai/
+                    output/molecular_analysis/spatial_tiles_hest/tfrecords_fake_
+                    other_epochs/epoch-1/224px_154um/SPA147.tfrecords[0m        
+[13:02:42] INFO     Wrote 1591 images to                                        
+                    [92m/nfs/turbo/umms-ukarvind/shared_data/bulk_to_spatial_ai/
+                    output/molecular_analysis/spatial_tiles_hest/tfrecords_fake_
+                    other_epochs/epoch-1/224px_154um/SPA148.tfrecords[0m        
+[13:02:47] INFO     Wrote 1920 images to                                        
+                    [92m/nfs/turbo/umms-ukarvind/shared_data/bulk_to_spatial_ai/
+                    output/molecular_analysis/spatial_tiles_hest/tfrecords_fake_
+                    other_epochs/epoch-1/224px_154um/SPA135.tfrecords[0m        
+slurmstepd: error: *** JOB 22342510 ON gl3109 CANCELLED AT 2025-03-15T13:02:51 ***
